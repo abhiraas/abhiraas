@@ -16,13 +16,13 @@
 <a href="https://your-portfolio-link.com"><img src="https://img.shields.io/badge/Portfolio-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 <a href="https://linkedin.com/in/your-handle"><img src="https://img.shields.io/badge/LinkedIn-0A0A23?style=for-the-badge&logo=linkedin&logoColor=B983FF"/></a>
 <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-0A0A23?style=for-the-badge&logo=gmail&logoColor=B983FF"/></a>
-<a href="https://github.com/your-username"><img src="https://img.shields.io/badge/GitHub-0A0A23?style=for-the-badge&logo=github&logoColor=B983FF"/></a>
+<a href="https://github.com/abhiraas"><img src="https://img.shields.io/badge/GitHub-0A0A23?style=for-the-badge&logo=github&logoColor=B983FF"/></a>
 
 <br/><br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=your-username&color=6C3AC7&style=flat-square&label=Profile+Views)
-![Followers](https://img.shields.io/github/followers/your-username?color=6C3AC7&style=flat-square&label=Followers)
-![Stars](https://img.shields.io/github/stars/your-username?color=6C3AC7&style=flat-square&label=Stars)
+![Profile Views](https://komarev.com/ghpvc/?username=abhiraas&color=6C3AC7&style=flat-square&label=Profile+Views)
+![Followers](https://img.shields.io/github/followers/abhiraas?color=6C3AC7&style=flat-square&label=Followers)
+![Stars](https://img.shields.io/github/stars/abhiraas?color=6C3AC7&style=flat-square&label=Stars)
 
 </div>
 
@@ -93,7 +93,7 @@ measurable impact.
 | Performance | [e.g. p95 latency under 200ms] |
 | Security | [e.g. JWT auth, rate limiting, input sanitization] |
 | Impact | [e.g. Reduced manual workload by 40%] |
-| Repository | [View on GitHub](https://github.com/your-username/project-one) |
+| Repository | [View on GitHub](https://github.com/abhiraas/project-one) |
 
 Built to [context/purpose]. Designed with [architectural decision], enabling [outcome].
 
@@ -112,7 +112,7 @@ Built to [context/purpose]. Designed with [architectural decision], enabling [ou
 | Performance | [metric] |
 | Security | [measure] |
 | Impact | [metric] |
-| Repository | [View on GitHub](https://github.com/your-username/project-two) |
+| Repository | [View on GitHub](https://github.com/abhiraas/project-two) |
 
 [Professional explanation of engineering choices and results.]
 
@@ -131,7 +131,7 @@ Built to [context/purpose]. Designed with [architectural decision], enabling [ou
 | Performance | [metric] |
 | Security | [measure] |
 | Impact | [metric] |
-| Repository | [View on GitHub](https://github.com/your-username/project-three) |
+| Repository | [View on GitHub](https://github.com/abhiraas/project-three) |
 
 [Professional explanation of engineering choices and results.]
 
@@ -198,10 +198,10 @@ Built to [context/purpose]. Designed with [architectural decision], enabling [ou
 
 <div align="center">
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=leetcode&logoColor=B983FF)](https://leetcode.com/your-username)
-[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-000000?style=for-the-badge&logo=geeksforgeeks&logoColor=B983FF)](https://geeksforgeeks.org/user/your-username)
-[![HackerRank](https://img.shields.io/badge/HackerRank-000000?style=for-the-badge&logo=hackerrank&logoColor=B983FF)](https://hackerrank.com/your-username)
-[![CodeChef](https://img.shields.io/badge/CodeChef-000000?style=for-the-badge&logo=codechef&logoColor=B983FF)](https://codechef.com/users/your-username)
+[![LeetCode](https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=leetcode&logoColor=B983FF)](https://leetcode.com/abhiraas)
+[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-000000?style=for-the-badge&logo=geeksforgeeks&logoColor=B983FF)](https://geeksforgeeks.org/user/abhiraas)
+[![HackerRank](https://img.shields.io/badge/HackerRank-000000?style=for-the-badge&logo=hackerrank&logoColor=B983FF)](https://hackerrank.com/abhiraas)
+[![CodeChef](https://img.shields.io/badge/CodeChef-000000?style=for-the-badge&logo=codechef&logoColor=B983FF)](https://codechef.com/users/abhiraas)
 
 </div>
 
@@ -211,10 +211,10 @@ Built to [context/purpose]. Designed with [architectural decision], enabling [ou
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=your-username&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=B983FF&icon_color=B983FF&text_color=C9D1D9" width="49%"/>
-<img src="https://streak-stats.demolab.com?user=your-username&theme=tokyonight&hide_border=true&background=0D1117&ring=B983FF&fire=B983FF&currStreakLabel=B983FF" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=abhiraas&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=B983FF&icon_color=B983FF&text_color=C9D1D9" width="49%"/>
+<img src="https://streak-stats.demolab.com?user=abhiraas&theme=tokyonight&hide_border=true&background=0D1117&ring=B983FF&fire=B983FF&currStreakLabel=B983FF" width="49%"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=your-username&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=B983FF&text_color=C9D1D9" width="50%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhiraas&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=B983FF&text_color=C9D1D9" width="50%"/>
 
 </div>
 
@@ -224,7 +224,7 @@ Built to [context/purpose]. Designed with [architectural decision], enabling [ou
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=your-username&theme=algolia&no-frame=true&row=1&column=7&margin-w=8" />
+<img src="https://github-profile-trophy.vercel.app/?username=abhiraas&theme=algolia&no-frame=true&row=1&column=7&margin-w=8" />
 
 </div>
 
@@ -234,7 +234,7 @@ Built to [context/purpose]. Designed with [architectural decision], enabling [ou
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=your-username&theme=react-dark&bg_color=0D1117&color=B983FF&line=B983FF&point=FFFFFF" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=abhiraas&theme=react-dark&bg_color=0D1117&color=B983FF&line=B983FF&point=FFFFFF" width="100%"/>
 
 </div>
 
@@ -244,7 +244,7 @@ Built to [context/purpose]. Designed with [architectural decision], enabling [ou
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/your-username/your-username/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+<img src="https://raw.githubusercontent.com/abhiraas/abhiraas/output/github-contribution-grid-snake-dark.svg" width="100%"/>
 
 </div>
 
@@ -274,7 +274,7 @@ Open To:
 
 <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Gmail-8A2BE2?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://linkedin.com/in/your-handle"><img src="https://img.shields.io/badge/LinkedIn-8A2BE2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://github.com/your-username"><img src="https://img.shields.io/badge/GitHub-8A2BE2?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/abhiraas"><img src="https://img.shields.io/badge/GitHub-8A2BE2?style=for-the-badge&logo=github&logoColor=white"/></a>
 <a href="https://your-portfolio-link.com"><img src="https://img.shields.io/badge/Portfolio-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 
 </div>
